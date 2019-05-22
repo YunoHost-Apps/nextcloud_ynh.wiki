@@ -10,8 +10,6 @@ For each failing patch:
 * then test again the package installation
 * ... then test the functionalities implemented by that patch (e.g. for Nextcloud, patch 00 implements log-out of YunoHost when you logout of Nextcloud)
 
-So unfortunately, no script will make it automatically...
-
 Another option for git fans would be to create patch-specific branches in the upstream repository, commit the patch, use git format-patch, and git rebase for each new need of adaptation, bu I guess the learning curve will be steeper for newcomers...
 
  
